@@ -1,0 +1,8 @@
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+body { background-color:#565656; padding:0;  margin: 0; }
+.textstyle1 { text-align:center; }
+#img_46617e6a { vertical-align: bottom; position:relative; display: inline-block; width:50%; background:none; height:auto;  }
+.textstyle2 { font-size:12pt; font-family:'Lucida Console', Monaco, monospace; color:#000000;  }
